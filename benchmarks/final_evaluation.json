@@ -1,0 +1,33 @@
+{
+    "test_period": "2025",
+    "total_requests": 2124095,
+    "supported_valuations": 2120464,
+    "unsupported_valuations": 3631,
+    "abstention_rate": 0.0017094339000845065,
+    "model_metrics": {
+        "mae": 0.37668395122438025,
+        "rmse": 0.6941449258469192,
+        "r2": 0.9956986492900916
+    },
+    "baseline_metrics": {
+        "mae": 0.36653655266924745,
+        "rmse": 0.6730706982491418,
+        "r2": 0.995955862474507
+    },
+    "mae_improvement_percent": -2.768454736979408,
+    "illiquid_metrics": {
+        "mae": 2.509140987934527,
+        "rmse": 3.3387043738634374,
+        "r2": 0.8581204292203386
+    },
+    "illiquid_baseline_metrics": {
+        "mae": 1.6397924423217773,
+        "rmse": 2.825130415750274,
+        "r2": 0.8984123468399048
+    },
+    "illiquid_improvement_percent": -53.01576731149227,
+    "illiquid_95_coverage": 0.9556696850925801,
+    "invalid_predictions": 0,
+    "prediction_time_seconds": 4.9661703999954625,
+    "batch_throughput": 426981.72418770357
+}

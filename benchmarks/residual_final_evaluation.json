@@ -1,0 +1,58 @@
+{
+    "evaluation_period": "2025",
+    "evaluation_type": "retrospective",
+    "model": "residual_xgboost",
+    "adjustment_strength": 0.75,
+    "total_requests": 2124095,
+    "supported_valuations": 2120464,
+    "unsupported_valuations": 3631,
+    "abstention_rate": 0.0017094339000845065,
+    "baseline_metrics": {
+        "mae": 0.36653655266924745,
+        "rmse": 0.6730706982491418,
+        "r2": 0.995955862474507,
+        "signed_bias": -0.01944387008292407
+    },
+    "model_metrics": {
+        "mae": 0.3622785921554376,
+        "rmse": 0.653490785699937,
+        "r2": 0.9961877314690689,
+        "signed_bias": -0.03291873625985718
+    },
+    "overall_improvement_percent": 1.1616741857808928,
+    "illiquid_records": 14798,
+    "illiquid_metrics": {
+        "mae": 1.5031398776354137,
+        "rmse": 2.444505469091714,
+        "r2": 0.9239418145102193,
+        "signed_bias": -0.4691518389504404
+    },
+    "illiquid_baseline_metrics": {
+        "mae": 1.6397924561656188,
+        "rmse": 2.8251304582551366,
+        "r2": 0.8984123419247706,
+        "signed_bias": 0.4562226138875072
+    },
+    "illiquid_improvement_percent": 8.333528918028097,
+    "illiquid_intervals": [
+        {
+            "nominal_coverage": 90,
+            "empirical_coverage": 92.19489120151371,
+            "mean_interval_width": 7.4200786324085755
+        },
+        {
+            "nominal_coverage": 95,
+            "empirical_coverage": 95.99270171644817,
+            "mean_interval_width": 10.215355060428204
+        },
+        {
+            "nominal_coverage": 99,
+            "empirical_coverage": 99.30395999459385,
+            "mean_interval_width": 18.679486605149314
+        }
+    ],
+    "invalid_predictions": 0,
+    "prediction_time_seconds": 0.4184728000036557,
+    "interval_evaluation_time_seconds": 5.528974000000744,
+    "batch_throughput": 5067148.928153696
+}

@@ -1,0 +1,234 @@
+{
+    "dataset_mode": "demo",
+    "source": "Historical corporate bond and Treasury data",
+    "selection_method": "Liquidity-stratified sampling with historical dependency preservation",
+    "supported_start_date": "2025-04-01",
+    "supported_end_date": "2025-04-04",
+    "supported_target_bonds": [
+        "00870WAA4",
+        "06374VC79",
+        "06747PVH9",
+        "141781AE4",
+        "25161FYA0",
+        "354613AM3",
+        "36966TEQ1",
+        "37046AED3",
+        "38151FDY6",
+        "477921AA8",
+        "48130CFK6",
+        "50540RAU6",
+        "53117CAT9",
+        "53263AAA6",
+        "611688AA0",
+        "63743FVL7",
+        "678858BL4",
+        "69371RS56",
+        "95001D6K1",
+        "95001DGE4",
+        "95001DGL8"
+    ],
+    "target_bond_count": 21,
+    "bonds_per_liquidity_group": 5,
+    "market_period_observations": 37034,
+    "comparable_feature_records": 37034,
+    "target_history_records": 4773,
+    "sample_cases": [
+        {
+            "cusip_id": "141781AE4",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "highly_stale",
+            "days_since_last_trade": 175,
+            "last_price": 103.5429992676,
+            "peer_count": 354
+        },
+        {
+            "cusip_id": "37046AED3",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "highly_stale",
+            "days_since_last_trade": 334,
+            "last_price": 86.3779983521,
+            "peer_count": 772
+        },
+        {
+            "cusip_id": "48130CFK6",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "highly_stale",
+            "days_since_last_trade": 173,
+            "last_price": 99.8184967041,
+            "peer_count": 653
+        },
+        {
+            "cusip_id": "95001DGE4",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "highly_stale",
+            "days_since_last_trade": 119,
+            "last_price": 100.7753982544,
+            "peer_count": 653
+        },
+        {
+            "cusip_id": "95001DGL8",
+            "valuation_date": "2025-04-04T00:00:00.000",
+            "liquidity_group": "highly_stale",
+            "days_since_last_trade": 91,
+            "last_price": 100.1050033569,
+            "peer_count": 697
+        },
+        {
+            "cusip_id": "06374VC79",
+            "valuation_date": "2025-04-04T00:00:00.000",
+            "liquidity_group": "illiquid",
+            "days_since_last_trade": 56,
+            "last_price": 100.1611022949,
+            "peer_count": 697
+        },
+        {
+            "cusip_id": "06747PVH9",
+            "valuation_date": "2025-04-04T00:00:00.000",
+            "liquidity_group": "illiquid",
+            "days_since_last_trade": 37,
+            "last_price": 85.9393997192,
+            "peer_count": 619
+        },
+        {
+            "cusip_id": "25161FYA0",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "illiquid",
+            "days_since_last_trade": 56,
+            "last_price": 99.7264022827,
+            "peer_count": 653
+        },
+        {
+            "cusip_id": "611688AA0",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "illiquid",
+            "days_since_last_trade": 35,
+            "last_price": 96.3000030518,
+            "peer_count": 44
+        },
+        {
+            "cusip_id": "678858BL4",
+            "valuation_date": "2025-04-03T00:00:00.000",
+            "liquidity_group": "illiquid",
+            "days_since_last_trade": 51,
+            "last_price": 100.4171981812,
+            "peer_count": 485
+        },
+        {
+            "cusip_id": "354613AM3",
+            "valuation_date": "2025-04-03T00:00:00.000",
+            "liquidity_group": "moderately_stale",
+            "days_since_last_trade": 9,
+            "last_price": 62.9724006653,
+            "peer_count": 506
+        },
+        {
+            "cusip_id": "38151FDY6",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "moderately_stale",
+            "days_since_last_trade": 14,
+            "last_price": 100.8684997559,
+            "peer_count": 489
+        },
+        {
+            "cusip_id": "53263AAA6",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "moderately_stale",
+            "days_since_last_trade": 12,
+            "last_price": 99.5,
+            "peer_count": 41
+        },
+        {
+            "cusip_id": "63743FVL7",
+            "valuation_date": "2025-04-03T00:00:00.000",
+            "liquidity_group": "moderately_stale",
+            "days_since_last_trade": 23,
+            "last_price": 92.5350036621,
+            "peer_count": 680
+        },
+        {
+            "cusip_id": "95001D6K1",
+            "valuation_date": "2025-04-04T00:00:00.000",
+            "liquidity_group": "moderately_stale",
+            "days_since_last_trade": 9,
+            "last_price": 96.1663970947,
+            "peer_count": 697
+        },
+        {
+            "cusip_id": "00870WAA4",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "recent",
+            "days_since_last_trade": 1,
+            "last_price": 85.7850036621,
+            "peer_count": 96
+        },
+        {
+            "cusip_id": "36966TEQ1",
+            "valuation_date": "2025-04-02T00:00:00.000",
+            "liquidity_group": "recent",
+            "days_since_last_trade": 2,
+            "last_price": 95.3509979248,
+            "peer_count": 653
+        },
+        {
+            "cusip_id": "477921AA8",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "recent",
+            "days_since_last_trade": 1,
+            "last_price": 103.0677032471,
+            "peer_count": 394
+        },
+        {
+            "cusip_id": "50540RAU6",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "recent",
+            "days_since_last_trade": 1,
+            "last_price": 97.948097229,
+            "peer_count": 105
+        },
+        {
+            "cusip_id": "69371RS56",
+            "valuation_date": "2025-04-01T00:00:00.000",
+            "liquidity_group": "recent",
+            "days_since_last_trade": 1,
+            "last_price": 101.0538024902,
+            "peer_count": 354
+        }
+    ],
+    "file_sizes_mib": {
+        "bonds_merged.parquet": 2.2837,
+        "valuation_features.parquet": 3.4763,
+        "treasury_clean.parquet": 0.0784
+    },
+    
+"total_dataset_size_mib": 5.8384,
+"synthetic_data": false,
+"redistribution_verified": false,
+"upstream_license_verified": true,
+"corporate_bond_source": {
+    "name": "Open Source Bond Asset Pricing",
+    "vintage": "2026",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_url": "https://huggingface.co/datasets/OpenBondAssetPricing/CorporateBonds",
+    "reference_revision": "a287eef0d09d12bd37d9d176fb9e39d6389b6e8a",
+    "reference_source_file": "daily/daily_panel/stage1_daily_panel_2026.parquet",
+    "reference_upstream_sha256": "1972c1be8c717b1234412175ea90cbfb5e7c1d01375e0956585e5cc4568beb29",
+    "local_source_provenance_verified": false
+},
+"treasury_source": {
+    "name": "Federal Reserve Economic Data (FRED)",
+    "provider": "Board of Governors of the Federal Reserve System",
+    "source_url": "https://fred.stlouisfed.org/"
+},
+"attribution_document": "DATA_SOURCES.md",
+"modifications": [
+    "Historical date filtering",
+    "Column selection",
+    "Data preprocessing",
+    "Treasury yield integration",
+    "Historical feature engineering",
+    "Comparable bond aggregation",
+    "Liquidity-stratified dataset extraction"
+]
+
+}

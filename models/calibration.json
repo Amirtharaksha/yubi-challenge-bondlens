@@ -1,0 +1,54 @@
+{
+    "method": "groupwise_split_conformal",
+    "calibration_period": "2024",
+    "prediction_policy": {
+        "recent_threshold_days": 7,
+        "recent_method": "last_price",
+        "stale_method": "xgboost",
+        "invalid_prediction_fallback": "last_price"
+    },
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.99
+    ],
+    "calibration_records": 2266620,
+    "groups": {
+        "highly_stale": {
+            "records": 4044,
+            "mae": 3.2229186821172546,
+            "thresholds": {
+                "90": 6.51788330078125,
+                "95": 8.542312622070312,
+                "99": 14.013984680175781
+            }
+        },
+        "illiquid": {
+            "records": 10181,
+            "mae": 1.943258327491894,
+            "thresholds": {
+                "90": 3.9459609985351562,
+                "95": 5.176948547363281,
+                "99": 8.973434448242188
+            }
+        },
+        "moderately_stale": {
+            "records": 53168,
+            "mae": 1.0362180289684866,
+            "thresholds": {
+                "90": 2.3256454467773438,
+                "95": 3.234375,
+                "99": 6.038063049316406
+            }
+        },
+        "recent": {
+            "records": 2199227,
+            "mae": 0.36508051098669075,
+            "thresholds": {
+                "90": 0.852203369140625,
+                "95": 1.202301025390625,
+                "99": 2.1716995239257812
+            }
+        }
+    }
+}

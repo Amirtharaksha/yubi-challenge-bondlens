@@ -1,0 +1,57 @@
+{
+    "method": "groupwise_split_conformal",
+    "model": "residual_xgboost",
+    "calibration_period": "2024",
+    "price_unit": "USD per 100 face value",
+    "prediction_policy": {
+        "recent_threshold_days": 7,
+        "recent_method": "last_price",
+        "stale_method": "residual_xgboost",
+        "adjustment_strength": 0.75,
+        "invalid_prediction_fallback": "last_price"
+    },
+    "confidence_levels": [
+        0.9,
+        0.95,
+        0.99
+    ],
+    "calibration_records": 2266620,
+    "groups": {
+        "highly_stale": {
+            "records": 4044,
+            "mae": 2.4151749278358023,
+            "thresholds": {
+                "90": 5.104772299528122,
+                "95": 6.928082704544067,
+                "99": 12.56831669807434
+            }
+        },
+        "illiquid": {
+            "records": 10181,
+            "mae": 1.4401357972727389,
+            "thresholds": {
+                "90": 3.146881964057684,
+                "95": 4.372714176774025,
+                "99": 8.03643649071455
+            }
+        },
+        "moderately_stale": {
+            "records": 53168,
+            "mae": 0.9152452491845704,
+            "thresholds": {
+                "90": 2.1118761599063873,
+                "95": 2.994931146502495,
+                "99": 5.687456771731377
+            }
+        },
+        "recent": {
+            "records": 2199227,
+            "mae": 0.36508051098669075,
+            "thresholds": {
+                "90": 0.852203369140625,
+                "95": 1.202301025390625,
+                "99": 2.1716995239257812
+            }
+        }
+    }
+}

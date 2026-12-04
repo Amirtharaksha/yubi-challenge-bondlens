@@ -1,0 +1,33 @@
+
+# Python environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large datasets
+data/raw/
+data/processed/
+data/temp/
+
+
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+Thumbs.db
+.DS_Store

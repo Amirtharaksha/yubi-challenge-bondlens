@@ -1,0 +1,22 @@
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: yubi-valuation-backend:1.2.0
+
+    container_name: yubi-valuation-backend
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      VALUATION_DATA_MODE: demo
+      PYTHONUNBUFFERED: "1"
+
+    volumes:
+      - ./data/demo:/app/data/demo:ro
+
+    restart: "no"
