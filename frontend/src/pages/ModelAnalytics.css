@@ -1,0 +1,153 @@
+
+.analytics-context {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  padding: 18px 22px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.analytics-context > div {
+  min-width: 0;
+}
+
+.analytics-context span {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.analytics-context strong {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.analytics-tabs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 5px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--surface);
+}
+
+.analytics-tab {
+  flex: 1;
+  min-height: 42px;
+  padding: 10px 18px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.analytics-tab:hover {
+  background: var(--surface-secondary);
+  color: var(--text-primary);
+}
+
+.analytics-tab.active {
+  border-color: rgb(37 99 235 / 15%);
+  background: rgb(37 99 235 / 10%);
+  color: #2563eb;
+  font-weight: 600;
+}
+
+[data-theme="dark"] .analytics-tab.active {
+  color: #60a5fa;
+}
+
+.analytics-panel-heading {
+  padding: 22px 24px;
+}
+
+.analytics-panel-heading h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.analytics-panel-heading p {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.analytics-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  text-align: left;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.analytics-table th {
+  padding: 14px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.analytics-table td {
+  padding: 17px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.analytics-table td:not(:first-child),
+.analytics-table th:not(:first-child) {
+  text-align: right;
+}
+
+.analytics-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.analytics-table tbody tr:hover {
+  background: var(--surface-secondary);
+}
+
+.recharts-default-legend {
+  font-size: 11px;
+}
+
+.recharts-tooltip-label {
+  color: var(--text-primary);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 1000px) {
+  .analytics-context {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .analytics-context {
+    gap: 16px;
+    padding: 16px;
+  }
+
+  .analytics-tab {
+    flex: none;
+    padding: 10px 14px;
+  }
+
+  .analytics-table th,
+  .analytics-table td {
+    padding: 13px 16px;
+  }
+}

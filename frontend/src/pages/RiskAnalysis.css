@@ -1,0 +1,43 @@
+
+.risk-table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+  font-size: 13px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+
+.risk-table th {
+  padding: 15px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-secondary);
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.risk-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.risk-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.risk-highlight-row {
+  background: rgb(37 99 235 / 5%);
+}
+
+.risk-table tbody tr:hover {
+  background: var(--surface-secondary);
+}
+
+@media (max-width: 768px) {
+  .risk-table th,
+  .risk-table td {
+    padding: 13px 16px;
+  }
+}

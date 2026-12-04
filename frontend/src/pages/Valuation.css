@@ -1,0 +1,132 @@
+
+.valuation-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.valuation-input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 11px 13px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface);
+  color: var(--text-primary);
+  font-size: 13px;
+  transition: border-color 150ms;
+}
+
+.valuation-input:focus {
+  border-color: #2563eb;
+  outline: 2px solid rgb(37 99 235 / 15%);
+  outline-offset: 1px;
+}
+
+.valuation-input::placeholder {
+  color: var(--text-secondary);
+}
+
+.valuation-input:disabled {
+  opacity: 0.6;
+}
+
+.confidence-selector {
+  display: flex;
+  min-height: 44px;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--surface-secondary);
+}
+
+.confidence-selector button {
+  flex: 1;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.confidence-selector button:hover {
+  color: var(--text-primary);
+}
+
+.confidence-selector button.confidence-active {
+  background: #2563eb;
+  color: #fff;
+}
+
+.valuation-secondary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: var(--text-primary);
+  background: var(--surface);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.valuation-secondary-button:hover {
+  background: var(--surface-secondary);
+}
+
+.valuation-secondary-button:disabled {
+  opacity: 0.5;
+}
+
+.valuation-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px;
+  border: 1px solid rgb(217 119 6 / 25%);
+  border-radius: 9px;
+  background: rgb(217 119 6 / 7%);
+  color: var(--warning);
+}
+
+.valuation-warning > svg {
+  flex-shrink: 0;
+}
+
+.liquidity-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.liquidity-recent {
+  color: var(--positive);
+  background: rgb(5 150 105 / 10%);
+}
+
+.liquidity-moderately_stale {
+  color: #3b82f6;
+  background: rgb(59 130 246 / 10%);
+}
+
+.liquidity-illiquid {
+  color: var(--warning);
+  background: rgb(217 119 6 / 10%);
+}
+
+.liquidity-highly_stale {
+  color: var(--negative);
+  background: rgb(220 38 38 / 9%);
+}
