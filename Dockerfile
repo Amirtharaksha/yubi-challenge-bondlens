@@ -1,5 +1,5 @@
 
-FROM python:3.11-slim
+FROM python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34
 
 LABEL description="Illiquid Asset Valuation and Uncertainty Calibration Engine"
 
@@ -11,9 +11,8 @@ ENV VALUATION_DATA_MODE=demo
 WORKDIR /app
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libgomp1 \
+    && apt-get install -y --no-install-recommends libgomp1=14.2.0-19 \
     && rm -rf /var/lib/apt/lists/*
-
 COPY requirements.txt .
 
 RUN python -m pip install --no-cache-dir -r requirements.txt
